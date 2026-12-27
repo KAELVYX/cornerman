@@ -1,0 +1,315 @@
+# not_interested
+Thanks for calling but this isn't something we want
+I'll save you some time, we don't need it
+We're doing alright without any of that
+Not for me, mate
+I really don't see us using this
+We're content with how it runs today
+It wouldn't be useful to a company like ours
+Honestly, no, but good luck with it
+That's of no use to me
+Appreciate it but we're not interested at this point
+We've survived this long without it
+I'm going to stop you there, it's a no
+We've no need for anything like this
+Sounds nice but it isn't for our kind of business
+Sorry, I have no interest in that
+We're okay as we are
+I don't want to change anything
+Nothing you say is going to change my mind
+We're not the right fit for that
+Nah, not for us
+# send_email
+Could you put that in an email for me
+Email it through and I'll have a read
+Got any literature you can send me
+Is there a page I can look at instead
+Whatever it is, send it to me in writing
+I'd need to see something by email before we talk
+Ping over the details and I'll go through them
+Send it to my work address
+Can you shoot over some info
+I'll give you an address, just send it there
+Let's do this over email
+Have you got a document that explains it
+Pop it in an email and I'll look tomorrow
+Just forward the information to our office
+If it's in my inbox I'll read it
+Send some material first
+I'd like something written down that I can share
+Just drop it in my email
+Send me the slides
+Can you send the details over
+# too_expensive
+That figure is higher than I'd like
+We can't stretch to that
+Wow, that's a lot
+For a business our size that's too much
+I've seen this done for a lot less
+We haven't got that sort of money lying around
+Is that the best price you can do
+Everything's going up already, I can't add another cost
+It isn't cheap, is it
+There's a freeze on spending here
+I'd struggle to pay that
+Our budget doesn't allow for it
+Nobody is going to approve that price
+You're pricier than the other guys
+We're a tiny company, we can't pay that
+I was thinking more like a hundred
+Too rich for my blood
+That would eat all of our profit
+We simply can't afford it
+Knock some money off and I'll think about it
+# have_provider
+There's already a firm that handles this for us
+My brother in law takes care of all of that
+We've got that sorted, thanks to our accounts team
+Our system sends those out by itself
+We brought someone in for that last spring
+I've already got software for it
+Another company looks after it for us
+The girl in accounts does it every Friday
+We've had a supplier for that for years
+We're already set up with somebody
+That's included in the package we have now
+We recently moved to a different provider
+We pay a service to do exactly that
+Our finance department covers it
+We've been using a competitor of yours since January
+We've got our own people for this
+There's an agency that manages it
+I have a bookkeeper for this kind of thing
+We're tied up with a different vendor at the moment
+We already have one of those
+# bad_timing
+Sorry, I'm right in the middle of lunch service
+Can I call you back
+It's really hectic here today
+Try me after five
+We're too busy to look at this until February
+I'm just about to start a meeting
+You've picked the worst possible day
+I'm walking into an appointment
+Let's talk once the season is over
+Ring me on Monday instead
+I can't deal with this right now
+I'm at the airport
+This month is impossible for us
+I've got somebody with me at the moment
+Can we speak another time
+My hands are full at the minute
+We just opened, come back to us in a couple of months
+I'm behind on everything, call later
+I'm getting my kids from school
+End of the quarter is a bad time for us
+# need_to_check
+I'd have to see what my business partner thinks
+That's something my wife and I would decide together
+Let me put it to the rest of the team
+I'll need to get the okay from management
+I have to weigh it up first
+The final call isn't only mine
+I want to go away and think about it
+Our director signs off on anything like this
+I'll talk it through with my brother, we own it together
+We'd have to discuss that internally
+I'm going to need a few days to think
+Let me look over it with our accountant
+It would have to be agreed by both owners
+I'd rather consider it before I say yes
+I need permission for something like that
+My boss would need to be involved
+I'll have to bring the others in on this
+We need to weigh up our options
+Someone above me has to approve it
+I can't commit until I've asked my partner
+# who_is_this
+Sorry, who's speaking
+What company is this again
+And how exactly did you find me
+I don't think I know you
+Is there a human on the line
+You sound like a recording
+What are you calling about
+Are you trying to sell me something
+How come you have my mobile number
+Who is it that you're with
+This isn't one of those scams, is it
+Could you tell me who you represent
+I didn't get your name
+Did somebody refer you to me
+Is this some kind of marketing call
+Am I supposed to know who you are
+Where's this call coming from
+Is that a real company
+What's the reason for the call
+Who am I talking to here
+# wrong_person
+That's not something I look after
+I'm the wrong guy to ask
+You need our purchasing department
+Our manager deals with that and she's away
+I think you've dialed the wrong number
+I only work here part time, I can't help with that
+There isn't a person called that in this office
+I'm just picking up the phone for a colleague
+He moved to a different company in March
+You'd be better off speaking to the owner
+I'm in sales, that's a finance question
+This is the workshop, not the office
+I can put you through to somebody else
+The lady who runs that has retired
+I'm not the one in charge here
+You've got a private house here
+That's dealt with by our head office
+I'm the intern
+Someone else would need to answer that for you
+The boss isn't here, I just work the counter
+# stop_calling
+I want you to delete my number
+Please don't ring here anymore
+Get rid of my number
+I've told you people before not to call
+You're calling a number on the do not call registry
+Remove this phone from your calling list
+That's the last time I want to hear from you
+Stop contacting me
+I've had enough of these calls, take me off
+Don't bother calling back ever
+One more call and I'm going to the authorities
+Make sure I don't get called again
+Strike me off your list
+We've requested removal already
+Take us out of your records
+Why do you keep phoning me, stop
+I don't want to be contacted
+Never dial this number again
+Please opt us out of all calls
+Quit phoning us
+# burned_before
+We did one of these before and it fell apart
+A company promised us that last year and we never saw anything
+The one we had before was more trouble than it was worth
+I paid for something similar and it sat there unused
+I've been stung by this type of service
+We had a go at that already, total failure
+They all say that until you've paid
+Our experience with these tools has been terrible
+We trialled something similar and dropped it within a month
+The previous company disappeared after we signed
+I've been through this before and it cost me a fortune
+That's what the last salesman said
+We bought into this once and it was a mess
+Setting up the last one nearly killed us
+We tried it, the team refused to use it
+I had one that made errors all the time
+It let us down last time
+I'm sceptical, the last three did nothing for us
+We've already been disappointed by something like that
+Honestly the last one was rubbish
+# asks_price
+What sort of price is it
+How much does something like this go for
+What would we pay each month
+Give me an idea of the cost
+Tell me what you charge
+Is it expensive
+What's the going rate
+Do I pay per person or a flat fee
+How much would you want for that
+Can you put a number on it
+What does a subscription cost
+Are there any upfront costs
+Talk to me about pricing
+What's your fee
+Okay so how much do you want
+What's it cost to run
+Is there a cheaper version
+What are other companies paying you
+How much to get going
+Could I have a price please
+# asks_proof
+Can you give me proof that it works
+What results have you had with other clients
+Who's using this at the moment
+In what way is yours any better
+How exactly does the thing work
+Any customers near us I could speak to
+Will it work with our books
+What difference would it make for us
+Can you demonstrate it
+Have you got any numbers to support that
+How would you go about it
+I'd want to see some success stories
+What can it do that a person can't
+How reliable is it
+What does it do exactly
+Why would I pick you over anyone else
+How quickly would it pay off
+Is there data on that
+What if it doesn't do what you say
+Which businesses have you helped
+# contract
+Would I be locked into anything
+How easy is it to get out
+Am I stuck with it for a year
+We don't want to be tied down
+Do you need us to commit
+Can we leave if we're not happy
+What's the length of the contract
+I hate long term agreements
+Do we have to sign up for the whole year
+Is it possible to cancel halfway
+I'd want to be able to walk away
+Is there a minimum period
+What if we change our mind after a month
+Is there a fee if I cancel
+How long do I have to stay
+Can we go month by month
+We're not signing up for anything long
+Does it renew by itself
+Is there any commitment
+What does the agreement say about cancelling
+# ready
+Go on then, let's have a look at it
+Wednesday morning is free for me
+All right, you've sold me
+Let's put something in the calendar
+Yes please, I'd like to see how it looks
+What's the next step
+Book me a slot
+I'm up for that
+Could we start next month
+Let's give it a go
+I can speak on Tuesday afternoon
+That's just what we've been missing
+Okay, fifteen minutes, I can do that
+How do we get going
+Sure, I'll join a call
+Half past three suits me
+I think we should do this
+Yes, arrange it
+We'd be keen to try it
+Let's set a time
+# chat
+Hello, this is Priya
+Yes, you've got the right place
+We make boxes and labels for food brands
+Not too bad, how about you
+There are nine of us here
+Okay, carry on
+Sorry, you cut out for a second
+We opened about six years ago
+Yeah, sure, what's up
+I'm the operations manager
+Most weeks we send around thirty invoices
+Mm, I know what you mean
+It's normally me or Tom who does them
+Hey
+Everything is on spreadsheets at the moment
+We deliver all over the state
+Yes, I can hear you now
+It does take a while, to be fair
+We work with a lot of small shops
+Good afternoon
