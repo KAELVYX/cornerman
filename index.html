@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cornerman</title>
+<meta name="description" content="Cornerman listens to a sales call, hears the objection and puts the next line in front of you. The AI model runs in your browser.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1244bd">
+<meta property="og:title" content="Cornerman, the voice in your corner on every sales call">
+<meta property="og:description" content="Play the call, then throw your own objection at it. The AI runs in your browser.">
+<meta property="og:image" content="https://kaelvyx.github.io/cornerman/img/share.jpg">
+<link rel="preload" href="fonts/sofia-xc.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="hero" data-who="">
+<main>
+<section class="stage" id="stage" aria-label="The ring">
+  <div class="layer set" data-depth="1"><img alt="" id="i-set"></div>
+  <div class="layer paint" aria-hidden="true"><p class="no"><span>They</span> <span>say no.</span></p><p class="yes"><span>You</span> <span>say this.</span></p></div>
+  <h1 class="sr">They say no. You say this.</h1>
+  <div class="layer speech" id="speech" aria-hidden="true"></div>
+  <div class="layer front" data-depth="1"><img alt="Two giant telephones, one blue and one red, face each other in a boxing ring" id="i-body"></div>
+  <div class="layer front" data-depth="1"><img alt="" class="part" id="i-handL"><img alt="" class="part" id="i-handR"></div>
+  <div class="layer micro" data-depth="1"><img alt="" class="part" id="i-mic"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="bar">
+    <a class="mark" href="#stage" id="home">Cornerman</a>
+    <p class="round" id="round" aria-hidden="true"><b id="roundNo"></b><span id="clock"></span></p>
+    <nav>
+      <button class="plain tool" id="pause" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="when-on" d="M7 4.5h3.6v15H7zM13.4 4.5H17v15h-3.6z"/><path class="when-off" d="M7 4.2 19.5 12 7 19.8z"/></svg><span>Pause</span></button>
+      <button class="plain tool" id="sound" aria-pressed="true" aria-label="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.2h3.8L12 4.8v14.4l-5.2-4.4H3z"/><path class="when-on line" d="M15.2 8.8a4.6 4.6 0 0 1 0 6.4M18 6a8.5 8.5 0 0 1 0 12"/><path class="when-off line" d="m15.5 9.5 5 5m0-5-5 5"/></svg><span>Sound on</span></button>
+      <button class="plain" id="toTry">Your turn</button><button class="plain" id="toCall">Hear the call</button></nav>
+  </header>
+
+  <div class="ticket" id="ticket">
+    <p>Cornerman listens to a sales call, hears the objection, and puts your next line in front of you.</p>
+    <button class="big red" id="play">Play the call</button>
+    <button class="big blue" id="try">Throw your own<span class="more"> objection</span></button>
+    <small id="ready">Warming up the model</small>
+  </div>
+
+  <div class="read" id="read" aria-hidden="true"><p class="read-head" id="readHead">Hearing</p><div class="rows" id="rows"></div></div>
+
+  <article class="card" id="card" aria-live="polite">
+    <p class="heard"><b id="cardName"></b><span id="cardWhen"></span></p>
+    <p class="say" id="cardSay"></p>
+    <footer><p id="cardTip"></p><button class="plain" id="other">Another line</button></footer>
+  </article>
+
+  <form class="spar" id="spar" autocomplete="off">
+    <label class="sr" for="said">Type what the prospect says</label>
+    <textarea id="said" rows="1" maxlength="160" placeholder="Say something a prospect would say" enterkeyhint="done" spellcheck="false"></textarea>
+    <div class="throws"><button type="button" class="big line" id="throw">Throw one for me</button><button type="button" class="big ghost" id="talk" hidden>Say it out loud</button></div>
+  </form>
+
+  <article class="result" id="result">
+    <h2>Booked. Thursday at two.</h2>
+    <ol id="tally"></ol>
+    <div class="throws"><button class="big red" id="again2">Your turn</button><button class="big blue" id="again">Play it again</button></div>
+  </article>
+
+  <ol class="rail" id="rail" aria-label="Rounds of the call"></ol>
+</section>
+
+<section class="tape" aria-labelledby="tapeTitle">
+  <h2 id="tapeTitle">Tale of the tape</h2>
+  <p class="under">The small model on this page, against the big one that trained it</p>
+  <div class="sides"><h3>Cornerman</h3><h3>Its teacher</h3></div>
+  <dl id="tapeRows"></dl>
+</section>
+
+<section class="misses" aria-labelledby="missTitle">
+  <div class="half blue"><h2 id="missTitle">Where it drops its guard</h2><p>These are real misreads from the 300 test lines. The model never trained on any of them.</p></div>
+  <div class="half red"><ul id="missList"></ul></div>
+</section>
+
+<section class="how" aria-labelledby="howTitle">
+  <div class="half blue">
+    <h2 id="howTitle">How it hears</h2>
+    <p>A small transformer reads the words so far and scores 15 kinds of line, from "too expensive" to "ready to go". It runs again on every new word, so it can call an objection before the sentence ends.</p>
+    <figure class="rise" id="rise"></figure>
+  </div>
+  <div class="half red">
+    <h2>How it answers</h2>
+    <p>It never makes up a line on the spot. It holds a fixed playbook, and the model picks the line that sits closest to what was said. A seller needs words they can trust, every time.</p>
+    <p>If someone says to stop calling, it doesn't pitch. It tells you to take them off the list.</p>
+    <p>A small model can't learn this from a few thousand examples alone. So a much bigger one learned it first, scored <span id="poolSize"></span> practice sentences, and the small one trained on its answers.</p>
+  </div>
+</section>
+
+<footer class="end">
+  <p>The call on this page is a script, read by computer voices. Every objection in it is spotted by the model running in your browser. Pinwheel, Marlow Print and the people in the call are made up.</p>
+  <p>What you type stays in this page. If you speak instead, your browser's own speech service turns it into text first.</p>
+  <p>Built by Sarim Imran. <a href="https://github.com/KAELVYX/cornerman">See the code</a></p>
+</footer>
+</main>
+<script type="module" src="stage.js"></script>
+</body>
+</html>

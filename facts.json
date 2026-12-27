@@ -1,0 +1,46 @@
+{
+ "ear": {
+  "right": 258,
+  "wrong": 42
+ },
+ "teacher": {
+  "right": 273,
+  "wrong": 27,
+  "ms": 18,
+  "weights": 95715087,
+  "mb": 383
+ },
+ "pool": 56455,
+ "misses": [
+  {
+   "text": "Our manager deals with that and she's away",
+   "heard": "have_provider",
+   "was": "wrong_person",
+   "p": 0.91
+  },
+  {
+   "text": "I'm the operations manager",
+   "heard": "wrong_person",
+   "was": "chat",
+   "p": 0.9
+  },
+  {
+   "text": "All right, you've sold me",
+   "heard": "chat",
+   "was": "ready",
+   "p": 0.87
+  },
+  {
+   "text": "I was thinking more like a hundred",
+   "heard": "chat",
+   "was": "too_expensive",
+   "p": 0.81
+  },
+  {
+   "text": "I'm walking into an appointment",
+   "heard": "ready",
+   "was": "bad_timing",
+   "p": 0.72
+  }
+ ]
+}
