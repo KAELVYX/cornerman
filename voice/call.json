@@ -1,0 +1,20 @@
+[
+ {"who":"P","text":"Hello, Marlow Print.","gap":0.5},
+ {"who":"R","text":"Hi Robin, it's Dana, from Pinwheel.","gap":0.35},
+ {"who":"P","text":"Sorry, who is this? Is this a sales call?","gap":0.9},
+ {"who":"R","text":"Fair question. Yes, it's a sales call. Give me twenty seconds, and then you can hang up on me.","card":true,"gap":0.35},
+ {"who":"P","text":"Ha. Okay, go on.","gap":0.3},
+ {"who":"R","text":"We get invoices paid on time, without anyone having to chase them.","gap":0.45},
+ {"who":"P","text":"Yeah, we already have someone for that. My bookkeeper does all the chasing.","gap":0.9},
+ {"who":"R","text":"Good, so it already matters to you. How many hours a week does the chasing take?","card":true,"gap":0.5},
+ {"who":"P","text":"Five, maybe six. But honestly, we tried a tool for this last year, and it was a disaster.","gap":0.9},
+ {"who":"R","text":"Ouch. What broke first, the setup, or what it sent to your customers?","card":true,"gap":0.45},
+ {"who":"P","text":"It kept chasing people who had already paid us.","gap":0.4},
+ {"who":"R","text":"Right. We check the bank first, so once it's paid, it goes quiet.","gap":0.45},
+ {"who":"P","text":"Hmm. So how much is it?","gap":0.9},
+ {"who":"R","text":"Ninety a month. What do six hours a week of chasing cost you now?","card":true,"gap":0.5},
+ {"who":"P","text":"More than ninety. But I'd have to run it by my partner first.","gap":0.9},
+ {"who":"R","text":"Makes sense. Let's do fifteen minutes with both of you, so you don't have to explain it twice.","card":true,"gap":0.45},
+ {"who":"P","text":"Alright. Thursday at two works for us.","gap":0.8},
+ {"who":"R","text":"Thursday at two it is. The invite is on its way.","card":true,"gap":0.6}
+]
